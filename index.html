@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Paw Heaven - Pet Care Service</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER AND NAVIGATION -->
+
+<header>
+    <h1>🐾 Paw Heaven</h1>
+    <p>Pet Care Service</p>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#services">Services</a>
+        <a href="#booking">Booking</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+
+<!-- PAGE 1: HOME -->
+
+<section id="home" class="page home">
+
+    <h2>Welcome to Paw Heaven</h2>
+
+    <p>
+        Your pet's happiness is our priority.
+        We provide loving and professional pet care services.
+    </p>
+
+    <a href="#about" class="button">
+        Next Page →
+    </a>
+
+</section>
+
+
+<!-- PAGE 2: ABOUT US -->
+
+<section id="about" class="page">
+
+    <h2>About Paw Heaven</h2>
+
+    <p>
+        Paw Heaven is a friendly pet care service center
+        that provides professional care for pets.
+    </p>
+
+    <h3>Our Mission</h3>
+
+    <p>
+        To provide safe, loving and reliable care
+        for every pet.
+    </p>
+
+    <h3>Our Vision</h3>
+
+    <p>
+        To become a trusted pet care center
+        for every pet parent.
+    </p>
+
+    <a href="#home" class="button">← Previous Page</a>
+
+    <a href="#services" class="button">Next Page →</a>
+
+</section>
+
+
+<!-- PAGE 3: SERVICES -->
+
+<section id="services" class="page">
+
+    <h2>Our Pet Care Services</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Pet Grooming</h3>
+            <p>Bathing, brushing and nail care.</p>
+        </div>
+
+        <div class="card">
+            <h3>Pet Boarding</h3>
+            <p>Safe and comfortable accommodation.</p>
+        </div>
+
+        <div class="card">
+            <h3>Pet Daycare</h3>
+            <p>Daily activities and pet supervision.</p>
+        </div>
+
+        <div class="card">
+            <h3>Pet Wellness</h3>
+            <p>Basic pet wellness guidance.</p>
+        </div>
+
+    </div>
+
+    <a href="#about" class="button">← Previous Page</a>
+
+    <a href="#booking" class="button">Next Page →</a>
+
+</section>
+
+
+<!-- PAGE 4: BOOKING -->
+
+<section id="booking" class="page">
+
+    <h2>Book an Appointment</h2>
+
+    <form id="bookingForm">
+
+        <label>Owner Name:</label>
+
+        <input type="text" id="ownerName" required>
+
+        <label>Pet Name:</label>
+
+        <input type="text" id="petName" required>
+
+        <label>Pet Type:</label>
+
+        <select id="petType" required>
+            <option value="">Select Pet</option>
+            <option>Dog</option>
+            <option>Cat</option>
+            <option>Other</option>
+        </select>
+
+        <label>Service:</label>
+
+        <select id="service" required>
+            <option value="">Select Service</option>
+            <option>Grooming</option>
+            <option>Boarding</option>
+            <option>Daycare</option>
+            <option>Wellness</option>
+        </select>
+
+        <label>Appointment Date:</label>
+
+        <input type="date" id="date" required>
+
+        <button type="submit" class="button">
+            Submit Booking
+        </button>
+
+    </form>
+
+    <p id="message"></p>
+
+    <a href="#services" class="button">← Previous Page</a>
+
+    <a href="#contact" class="button">Next Page →</a>
+
+</section>
+
+
+<!-- PAGE 5: CONTACT -->
+
+<section id="contact" class="page">
+
+    <h2>Contact Paw Heaven</h2>
+
+    <p>We would love to hear from you!</p>
+
+    <p>
+        Address: Your Shop Address
+    </p>
+
+    <p>
+        Phone:
+        <a href="tel:+919876543210">
+            +91 98765 43210
+        </a>
+    </p>
+
+    <p>
+        Email:
+        <a href="mailto:hello@pawheaven.com">
+            hello@pawheaven.com
+        </a>
+    </p>
+
+    <a href="https://www.google.com/maps"
+       target="_blank">
+        View Location on Google Maps
+    </a>
+
+    <br><br>
+
+    <a href="#booking" class="button">
+        ← Previous Page
+    </a>
+
+    <a href="#home" class="button">
+        Back to Home ↑
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2026 Paw Heaven Pet Care Service
+    </p>
+
+    <a href="#home">Home</a>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,199 @@
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7f0;
+    color: #333;
+}
+
+
+/* Header */
+
+header {
+    background-color: #355e3b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 35px;
+}
+
+header p {
+    margin: 10px;
+}
+
+
+/* Navigation */
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #f6c98d;
+}
+
+
+/* Pages */
+
+.page {
+    min-height: 100vh;
+    padding: 80px 30px;
+    text-align: center;
+    scroll-margin-top: 20px;
+}
+
+.home {
+    background-color: #dcebd7;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.page h2 {
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+.page p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+
+/* Buttons */
+
+.button {
+    display: inline-block;
+    background-color: #355e3b;
+    color: white;
+    padding: 12px 25px;
+    margin: 15px 5px;
+    border-radius: 25px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: #243f29;
+}
+
+
+/* Service Cards */
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin: 30px 0;
+}
+
+.card {
+    background-color: white;
+    padding: 30px;
+    width: 250px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px #00000015;
+}
+
+.card h3 {
+    color: #355e3b;
+    margin-bottom: 15px;
+}
+
+
+/* Booking Form */
+
+form {
+    max-width: 450px;
+    margin: 30px auto;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: bold;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+form button {
+    margin-top: 20px;
+}
+
+#message {
+    color: #355e3b;
+    font-weight: bold;
+}
+
+
+/* Contact Links */
+
+#contact a {
+    color: #355e3b;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #355e3b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer a {
+    color: white;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .page h2 {
+        font-size: 28px;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+}
